@@ -1,0 +1,15 @@
+# Python 3.12 (PaddlePaddle has no wheels for 3.14). Versions are the ones tested.
+paddlepaddle==3.3.1          # inference runtime for PaddleOCR (CPU build)
+paddleocr==3.7.0             # primary OCR engine (PP-OCRv5 mobile models)
+opencv-python-headless==5.1.0.95   # image cleaning: deskew, ink removal, background flattening
+pypdfium2==5.15.2            # PDF page rendering + reading an existing text layer (permissive licence)
+numpy==2.3.5
+pillow==13.0.0
+rapidfuzz==3.14.6            # row alignment between engines, fuzzy heading matching
+openpyxl==3.1.5              # Excel output
+fastapi==0.165.0             # upload / job / download API
+uvicorn==0.55.0
+python-multipart==0.0.34     # file uploads for FastAPI
+pytest==9.2.0
+httpx==0.29.0                # API tests
+# System packages: tesseract-ocr (second OCR engine)

@@ -1,0 +1,8 @@
+.venv/
+.bootstrap/
+__pycache__/
+.pytest_cache/
+outputs/
+data/
+samples/
+.env
